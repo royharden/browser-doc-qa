@@ -38,7 +38,7 @@ try {
     await page.getByRole('checkbox', { name: /Save imported documents/ }).check();
     await page.getByText('browser storage (IndexedDB)').waitFor();
     await page.locator('input[type=file]').setInputFiles(fixture);
-    await page.getByText('sfconv-lantern.txt').waitFor();
+    await page.getByRole('heading', { name: 'Source: sfconv-lantern.txt' }).waitFor();
     await page.locator('#question').fill('What is the cedar pier lantern code?');
     await page.getByRole('button', { name: 'Ask', exact: true }).click();
     const excerpt = page.locator('blockquote').first();
@@ -50,11 +50,11 @@ try {
     await page.screenshot({ path: resolve(output, `pass${pass}-answer.png`) });
     await page.reload({ waitUntil: 'networkidle' });
     await page.getByText('browser storage (IndexedDB)').waitFor();
-    const saved = page.getByRole('button', { name: 'sfconv-lantern.txt' });
+    const saved = page.getByRole('button', { name: 'sfconv-lantern.txt', exact: true });
     await saved.waitFor();
     await saved.click();
-    await page.locator('dd', { hasText: 'sfconv-lantern.txt' }).waitFor();
-    await page.getByText(quote).waitFor();
+    await page.getByRole('heading', { name: 'Source: sfconv-lantern.txt' }).waitFor();
+    await page.getByText(quote, { exact: true }).waitFor();
     await page.screenshot({ path: resolve(output, `pass${pass}-reloaded.png`) });
     assert.deepEqual(external, []);
     passes.push({ pass, quote: text, citation, external });
