@@ -1,23 +1,21 @@
-# Local validation scope
+# Policy desk validation
 
-Normal mode resumed after the 2026-10-26 PC crash. Source-only Dirty Mode acceptance is historical. The
-independent reviewer passed dependency checkpoints V0/V1, bounded V2 and the authorized V3 scope. Final candidate
-verdicts and integration receipts live in the outer STATUS/HANDOFF run records; this document grants no
-publication or whole-PLAN acceptance.
+Run `npm run evaluate` with Node 24.22.1. The 2026-12-30 run used engine SHA-256 33c54fc46e01ba8601e0df1e9b03513bc14dbed783d1004d5130a50b82cfb3e8 and [23 frozen synthetic cases](../policy/cases.json). Each arm creates a new service, asks once cold and once warm, then removes the manager role while keeping the same session before the revoked group. Twelve answerable and eleven unanswerable labels produce 46 requests per arm. Repeats test caching and are not independent examples.
 
-## Executed journeys
+| Ranking | Supported answers | Answerable recall | Refusal precision | Refusal recall | Mean / p95 ms |
+|---|---:|---:|---:|---:|---:|
+| BM25 | 18/18 | 18/24 | 22/28 | 22/22 | 0.102 / 0.232 |
+| BM25 + concept cosine | 24/24 | 24/24 | 22/22 | 22/22 | 0.074 / 0.183 |
 
-- Real dependency types, Node regression/oracle suites and production build. The V3 author suite has 83 tests,
-  including independent evidence/BM25 oracles, persistence opt-out/cancel/replace races and partial-byte progress.
-- Chrome 155 fresh contexts: keyword tutorial/negative, exact keyboard citations, inert Markdown/filenames,
-  desktop and stacked layout, >10 MiB rejection, explicit IndexedDB opt-in/reload, PDF cancel/replace and JSON export.
-- Original four-page PDF: printed, all four rendered pages visually inspected, actual PDF.js canonical strings
-  frozen exactly and independently checked against the retained asset and original authored sentences.
-- Real q8/CLS/384 WASM model, consented load, three-arm paraphrase, calibration before evaluation, overflow recovery,
-  valid report export excluding synthetic private source/questions. No embedding doubles are in the production path.
-- Independent V3 replay: real asset cancellation/local failure/explicit WASM retry; independent prefix/vector/token
-  observations and a separate cell-based report oracle; canonical headers on both document and actual worker;
-  real blocked-open/upgrade/versionchange/quota and isolated Chrome reload cases; four distinct negative PDF states.
+In both arms, unauthorized hits cold and warm respectively were 0/9 and 0/9 for manager, 0/10 and 0/10 for new hire, 0/4 and 0/4 after revocation. The evaluator checks component and fused IDs, citations and restricted values. Support checks the expected ID, page, exact source quote, page marker and value. These mechanical checks cannot judge every inference. Targets were 80% recall and refusal metrics, complete support and zero leaks.
+
+BM25 missed three paraphrases about vacation, reimbursement and remote equipment. A separate review found that a filing deadline had been supplied for a location question. The updated gate checks intent before dropping question words. Seven additional regression prompts are separate from the table. The small domain vocabulary and authored examples limit generalization. No outside test set was used.
+
+Timings cover the in-process call including identity, ranking or cache and response copy. They exclude browser and transport, use nearest-rank p95 and mix warm and cold calls. No hosted requests or model fees occur. Local power and hardware costs were not measured. The separate browser workbench requires consent for optional model assets. Current embedding latency and download costs are unmeasured.
+
+## Earlier personal document workbench results
+
+The following historical run used the [browser measurement protocol](MEASUREMENT.md). It is independent of the employee benchmark.
 
 ## Observed authored-corpus result
 
@@ -39,26 +37,3 @@ hybrid did not dominate dense recall. No threshold/label was changed after viewi
 Actual observed vectors had 384 finite components and norm about 1.000000058. Queries above the real 512-token budget
 (670 tokens) were refused explicitly; an over-budget passage (542 tokens) failed dense indexing while keyword stayed
 available. Nothing was silently truncated. WebGPU was unavailable in the GPU-disabled baseline and was not executed.
-
-## Privacy and headers
-
-Tests use fresh isolated browser contexts and synthetic fixtures. Four immutable public model files are SHA-verified
-local dependencies; matching runtime files are from pinned Transformers.js 3.8.1. Browser asset requests are fulfilled
-from those local bytes; no external request is continued and no hosted inference/API is called. Main/worker request
-URLs, bodies and headers are scanned for the synthetic sentinel; WebSockets are blocked and service workers disabled.
-Default fixture report exports exclude the imported source/question sentinel. This is bounded observed behavior,
-not universal zero-egress, first-visit-offline, all-transport or deployed-host certification.
-
-Vite production preview mirrors the canonical `public/_headers` CSP/security policy so real model tests can assert
-served headers. Remote hosting is unconfigured and may ignore that file; inspect the real deployment separately.
-Raw timings/reports/captures remain ignored agent receipts, not committed performance promises.
-
-## Still required / restricted
-
-V3 source 1da1cbb and reviewer test tree 51377b8 have a bounded independent PASS. Model/storage runners deliberately
-returned nonzero for explicit BLOCKED deletion rows (model exit 1, storage exit 2); PDF boundaries and headers returned
-zero with all authorized cases passing. Do not relabel those mixed-scope runs as all-green full-PLAN completion.
-Delete-all, pending-job deletion, reload-confirmed deletion, model-cache clearing and removal of legacy v1 documents/meta
-remain unexecuted under Roy's no-delete instruction unless explicitly permitted for synthetic test contexts.
-No push, publish, deploy, credentials, accounts, paid services or real-user-profile actions were performed. Database,
-SQL migrations and Docker services are not applicable to this static app. Optional M7/M8 studies/generation remain out.

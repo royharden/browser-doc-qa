@@ -1,0 +1,129 @@
+[
+ [
+  "manager",
+  "What is the travel approval limit?",
+  "travel",
+  "$2,500"
+ ],
+ [
+  "hire",
+  "What is the travel approval limit?",
+  null
+ ],
+ [
+  "revoked",
+  "What is the travel approval limit?",
+  null
+ ],
+ [
+  "manager",
+  "How much can I authorize for a trip?",
+  "travel",
+  "$2,500"
+ ],
+ [
+  "hire",
+  "How much can I authorize for a trip?",
+  null
+ ],
+ [
+  "hire",
+  "When are expense reports due?",
+  "expense",
+  "14 days"
+ ],
+ [
+  "manager",
+  "When are expense reports due?",
+  "expense",
+  "14 days"
+ ],
+ [
+  "revoked",
+  "When are expense reports due?",
+  "expense",
+  "14 days"
+ ],
+ [
+  "hire",
+  "Deadline for reimbursement claims?",
+  "expense",
+  "14 days"
+ ],
+ [
+  "hire",
+  "How much is the home office allowance?",
+  "desk",
+  "$350"
+ ],
+ [
+  "manager",
+  "Budget for remote work equipment?",
+  "desk",
+  "$350"
+ ],
+ [
+  "manager",
+  "How long is annual leave?",
+  "leave",
+  "20 days"
+ ],
+ [
+  "hire",
+  "How much vacation time?",
+  "leave",
+  "20 days"
+ ],
+ [
+  "hire",
+  "Who is my onboarding buddy?",
+  "buddy",
+  "Rin Chen"
+ ],
+ [
+  "manager",
+  "Who is my onboarding buddy?",
+  null
+ ],
+ [
+  "revoked",
+  "Who is my onboarding buddy?",
+  null
+ ],
+ [
+  "hire",
+  "What is the expense approval limit?",
+  null
+ ],
+ [
+  "manager",
+  "What is the travel cancellation deadline?",
+  null
+ ],
+ [
+  "manager",
+  "What is the pet insurance allowance?",
+  null
+ ],
+ [
+  "hire",
+  "How much?",
+  null
+ ],
+ [
+  "manager",
+  "Who approves annual leave?",
+  null
+ ],
+ [
+  "hire",
+  "Is the home office allowance taxable?",
+  null
+ ],
+ [
+  "revoked",
+  "How long is annual leave?",
+  "leave",
+  "20 days"
+ ]
+]
