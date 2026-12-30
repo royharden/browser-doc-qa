@@ -11,10 +11,12 @@
     "build": "tsc -p tsconfig.json --noEmit && vite build",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "preview": "vite preview",
-    "test": "node --experimental-strip-types --test --test-concurrency=1 tests/*.test.ts tests/acceptance/*.test.ts",
+    "test": "node --experimental-strip-types --test --test-concurrency=1 tests/*.test.ts tests/acceptance/*.test.ts policy/*.test.mjs",
     "test:browser": "node scripts/validate-browser.mjs",
     "prepare:pdf": "node scripts/validate-browser.mjs --prepare-pdf",
-    "test:model-browser": "node scripts/validate-model-browser.mjs"
+    "test:model-browser": "node scripts/validate-model-browser.mjs",
+    "policy": "node --experimental-strip-types policy/server.mjs",
+    "evaluate": "node --experimental-strip-types policy/evaluate.mjs"
   },
   "dependencies": {
     "@huggingface/transformers": "3.8.1",
@@ -31,6 +33,8 @@
     "vite": "6.4.5"
   },
   "overrides": {
-    "sharp": "0.35.5"
+    "sharp": "0.35.5",
+    "tar": "8.2.3",
+    "semver@7": "7.8.6"
   }
 }

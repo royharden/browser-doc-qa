@@ -1,6 +1,6 @@
 # Measurement protocol (short reference)
 
-Source of truth: the code in `src/lib/{metrics,calibrate,protocol,reportValidate}.ts`. No run has happened yet.
+Source of truth: the code in `src/lib/{metrics,calibrate,protocol,reportValidate}.ts`. See [validation](VALIDATION.md) for the historical browser run and separate policy benchmark.
 
 - Corpus: Cedar Ridge Tool Library, 8 original pages, at least 16 page-bounded chunks (validated at run time).
 - Calibration: 12 questions, used only to choose the two answer gates. Keyword coverage and dense cosine are
